@@ -6,6 +6,10 @@ Chamilo Shell script
 The Chamilo Shell ("Chash") is a command-line PHP tool meant to speed up the management of (multiple)
 Chamilo portals under Linux.
 
+**Chash only supports Chamilo 1.x for now.** It does not work with Chamilo 2 or 3: see
+[issue #56](https://github.com/chamilo/chash/issues/56). For these versions, use the console of Chamilo
+itself: run `php bin/console list` from the root directory of Chamilo to see its commands.
+
 Installation
 ====================
 
